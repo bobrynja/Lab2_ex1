@@ -1,0 +1,32 @@
+
+ol {
+    background-color: rgb(239, 137, 137);
+    list-style-type: none;
+    counter-reset: my-counter;
+    padding: 10px;
+    display: block;
+    width: 40%;
+    color: white;
+}
+li {
+    background-color: #d24e4e;
+    
+    margin: 10px;
+    position: relative;
+    
+}
+
+ol > li::before {
+    counter-increment: my-counter;
+    content: counter(my-counter)". ";
+    background-color: #d24e4e;
+    padding: 0 5px 0 10px;
+}
+
+span, div {
+    background-color: #982626;
+    display: inline-block;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 7px 15px;
+}
